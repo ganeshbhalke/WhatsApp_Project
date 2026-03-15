@@ -1,0 +1,191 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#752c43;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:30px;
+}
+
+.title{
+margin-bottom:25px;
+text-align: center;
+margin-right: 40%;
+color: hotpink;
+}
+
+.container{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+
+
+
+}
+
+.chat-box{
+width:300px;
+background:rgb(150, 37, 129);
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+padding:15px;
+display:flex;
+flex-direction:column;
+}
+
+.chat-box h3{
+margin-bottom:10px;
+/* background-color: #574fd6; */
+}
+
+.chat{
+height:300px;
+border:1px solid #eee;
+border-radius:8px;
+padding:10px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:6px;
+background:#fafafa;
+}
+
+.message{
+padding:7px 12px;
+border-radius:14px;
+max-width:70%;
+font-size:14px;
+word-wrap:break-word;
+}
+
+.left{
+background:#e5e5ea;
+align-self:flex-start;
+}
+
+.right{
+background:#6c63ff;
+color:white;
+align-self:flex-end;
+}
+
+.input-area{
+display:flex;
+margin-top:10px;
+gap:5px;
+}
+
+input{
+flex:1;
+padding:7px;
+border-radius:6px;
+border:1px solid #ccc;
+outline:none;
+}
+
+button{
+padding:7px 12px;
+border:none;
+background:#6c63ff;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#574fd6;
+}
+
+.msg-actions{
+margin-top:4px;
+display:flex;
+gap:5px;
+}
+
+.msg-actions button{
+background:none;
+border:none;
+cursor:pointer;
+font-size:12px;
+}
+.chat {
+  height: 300px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #fafafa;
+}
+
+.message{
+max-width:70%;
+border-radius:16px;
+padding:10px;
+display:flex;
+flex-direction:column;
+gap:6px;
+font-size:14px;
+}
+
+.left {
+  background: #0e5e62;
+  align-self: flex-start;
+}
+
+.right {
+  background: #6c63ff;
+  color: rgb(160, 24, 101);
+  align-self: flex-end;
+}
+
+.msg-actions{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:5px;
+width:100%;
+}
+
+
+.msg-actions button{
+border:none;
+background:transparent;
+cursor:pointer;
+font-size:14px;
+padding:2px 4px;
+}
+
+.msg-actions button:hover{
+transform:scale(1.15);
+}
+
+.chat{
+height:300px;
+border-radius:8px;
+padding:10px;
+overflow-y:auto;
+display:flex;
+flex-direction:column;
+gap:6px;
+
+background-image:url("https://img.freepik.com/free-photo/lavender-field-sunset-near-valensole_268835-3910.jpg?semt=ais_hybrid&w=740&q=80");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+}
+
+.chatgana{
+background-image:url("https://img.freepik.com/free-photo/beautiful-lake-mountains_395237-44.jpg?semt=ais_hybrid&w=740&q=80");
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+}
